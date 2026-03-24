@@ -1,0 +1,14 @@
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\bin\Debug\net10.0\JetBrains.exe
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\bin\Debug\net10.0\JetBrains.deps.json
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\bin\Debug\net10.0\JetBrains.runtimeconfig.json
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\bin\Debug\net10.0\JetBrains.dll
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\bin\Debug\net10.0\JetBrains.pdb
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\obj\Debug\net10.0\JetBrains.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\obj\Debug\net10.0\JetBrains.AssemblyInfoInputs.cache
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\obj\Debug\net10.0\JetBrains.AssemblyInfo.cs
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\obj\Debug\net10.0\JetBrains.csproj.CoreCompileInputs.cache
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\obj\Debug\net10.0\JetBrains.dll
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\obj\Debug\net10.0\refint\JetBrains.dll
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\obj\Debug\net10.0\JetBrains.pdb
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\obj\Debug\net10.0\JetBrains.genruntimeconfig.cache
+C:\Users\15bra\RiderProjects\JetBrains\JetBrains\obj\Debug\net10.0\ref\JetBrains.dll
